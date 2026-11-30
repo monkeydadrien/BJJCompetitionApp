@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:02:30.276379+00:00",
+  "generatedAt": "2026-11-30T23:58:26.052335+00:00",
   "events": [
     {
       "id": 2482,
@@ -199,206 +199,6 @@
       "lon": -71.1468613
     },
     {
-      "id": 3383,
-      "name": "Balne\u00e1rio Cambori\u00fa International Open IBJJF Jiu-Jitsu Championship 2026",
-      "slug": "balneario-camboriu-international-open-ibjjf-jiu-jitsu-championship-2026",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-29",
-      "city": "Balne\u00e1rio Camburi\u00fa",
-      "country": "South America",
-      "venue": "Gin\u00e1sio Hamilton Linhares Cruz",
-      "address": "R. Jardim da Saudade, 315, Barra, Balne\u00e1rio Camburi\u00fa, SC 88332 055",
-      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3383/PublicRegistrations?lang=en-US",
-      "priceTiers": [
-        {
-          "name": "Standard",
-          "price": 258.0,
-          "deadline": "2026-10-30"
-        },
-        {
-          "name": "Standard",
-          "price": 281.0,
-          "deadline": "2026-11-20"
-        },
-        {
-          "name": "Balne\u00e1rio Camburi\u00fa International Open IBJJF 2026 - Combo",
-          "price": 455.0,
-          "deadline": "2026-10-30"
-        },
-        {
-          "name": "Balne\u00e1rio Camburi\u00fa International Open IBJJF 2026 - Combo",
-          "price": 487.0,
-          "deadline": "2026-11-20"
-        }
-      ],
-      "divisions": [],
-      "lat": null,
-      "lon": null
-    },
-    {
-      "id": 3405,
-      "name": "Paris Fall International Open IBJJF Jiu-Jitsu Championship 2026",
-      "slug": "paris-fall-international-open-ibjjf-jiu-jitsu-championship-2026",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-29",
-      "city": "Paris",
-      "country": "Europe",
-      "venue": "Salle Charpy - Stade Charl\u00e9ty",
-      "address": "17 Av. Pierre de Coubertin, Paris, Ile de France 75013",
-      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3405/PublicRegistrations?lang=en-US",
-      "priceTiers": [
-        {
-          "name": "Standard",
-          "price": 99.0,
-          "deadline": "2026-09-04"
-        },
-        {
-          "name": "Standard",
-          "price": 138.0,
-          "deadline": "2026-10-30"
-        },
-        {
-          "name": "Standard",
-          "price": 167.0,
-          "deadline": "2026-11-20"
-        },
-        {
-          "name": "Paris Fall International Open IBJJF 2026 - Combo",
-          "price": 168.0,
-          "deadline": "2026-09-04"
-        },
-        {
-          "name": "Paris Fall International Open IBJJF 2026 - Combo",
-          "price": 236.0,
-          "deadline": "2026-10-30"
-        },
-        {
-          "name": "Paris Fall International Open IBJJF 2026 - Combo",
-          "price": 284.0,
-          "deadline": "2026-11-20"
-        }
-      ],
-      "divisions": [],
-      "lat": 48.8787706,
-      "lon": 2.3222823
-    },
-    {
-      "id": 3384,
-      "name": "Balne\u00e1rio Cambori\u00fa International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "slug": "balneario-camboriu-international-open-ibjjf-jiu-jitsu-no-gi-championship-2026",
-      "startDate": "2026-11-29",
-      "endDate": "2026-11-29",
-      "city": "Balne\u00e1rio Camburi\u00fa",
-      "country": "South America",
-      "venue": "Gin\u00e1sio Hamilton Linhares Cruz",
-      "address": "R. Jardim da Saudade, 315, Barra, Balne\u00e1rio Camburi\u00fa, SC 88332 055",
-      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3384/PublicRegistrations?lang=en-US",
-      "priceTiers": [
-        {
-          "name": "Standard",
-          "price": 258.0,
-          "deadline": "2026-10-30"
-        },
-        {
-          "name": "Standard",
-          "price": 281.0,
-          "deadline": "2026-11-20"
-        },
-        {
-          "name": "Balne\u00e1rio Camburi\u00fa International Open IBJJF 2026 - Combo",
-          "price": 455.0,
-          "deadline": "2026-10-30"
-        },
-        {
-          "name": "Balne\u00e1rio Camburi\u00fa International Open IBJJF 2026 - Combo",
-          "price": 487.0,
-          "deadline": "2026-11-20"
-        }
-      ],
-      "divisions": [],
-      "lat": null,
-      "lon": null
-    },
-    {
-      "id": 3385,
-      "name": "Balne\u00e1rio Cambori\u00fa Kids International Open IBJJF Jiu-Jitsu Championship 2026",
-      "slug": "balneario-camboriu-kids-international-open-ibjjf-jiu-jitsu-championship-2026",
-      "startDate": "2026-11-29",
-      "endDate": "2026-11-29",
-      "city": "Balne\u00e1rio Camburi\u00fa",
-      "country": "South America",
-      "venue": "Gin\u00e1sio Hamilton Linhares Cruz",
-      "address": "R. Jardim da Saudade, 315, Barra, Balne\u00e1rio Camburi\u00fa, SC 88332 055",
-      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3385/PublicRegistrations?lang=en-US",
-      "priceTiers": [
-        {
-          "name": "Standard",
-          "price": 187.0,
-          "deadline": "2026-08-28"
-        },
-        {
-          "name": "Standard",
-          "price": 213.0,
-          "deadline": "2026-10-02"
-        },
-        {
-          "name": "Standard",
-          "price": 239.0,
-          "deadline": "2026-11-20"
-        }
-      ],
-      "divisions": [],
-      "lat": null,
-      "lon": null
-    },
-    {
-      "id": 3406,
-      "name": "Paris Fall International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "slug": "paris-fall-international-open-ibjjf-jiu-jitsu-no-gi-championship-2026",
-      "startDate": "2026-11-29",
-      "endDate": "2026-11-29",
-      "city": "Paris",
-      "country": "Europe",
-      "venue": "Salle Charpy - Stade Charl\u00e9ty",
-      "address": "17 Av. Pierre de Coubertin, Paris, Ile de France 75013",
-      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3406/PublicRegistrations?lang=en-US",
-      "priceTiers": [
-        {
-          "name": "Standard",
-          "price": 99.0,
-          "deadline": "2026-09-04"
-        },
-        {
-          "name": "Standard",
-          "price": 138.0,
-          "deadline": "2026-10-30"
-        },
-        {
-          "name": "Standard",
-          "price": 167.0,
-          "deadline": "2026-11-20"
-        },
-        {
-          "name": "Paris Fall International Open IBJJF 2026 - Combo",
-          "price": 168.0,
-          "deadline": "2026-09-04"
-        },
-        {
-          "name": "Paris Fall International Open IBJJF 2026 - Combo",
-          "price": 236.0,
-          "deadline": "2026-10-30"
-        },
-        {
-          "name": "Paris Fall International Open IBJJF 2026 - Combo",
-          "price": 284.0,
-          "deadline": "2026-11-20"
-        }
-      ],
-      "divisions": [],
-      "lat": 48.8787706,
-      "lon": 2.3222823
-    },
-    {
       "id": 3164,
       "name": "Japanese National IBJJF Jiu-Jitsu Championship 2026",
       "slug": "japanese-national-ibjjf-jiu-jitsu-championship-2026",
@@ -562,43 +362,6 @@
       "lon": -81.428486
     },
     {
-      "id": 3270,
-      "name": "Waco International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
-      "slug": "waco-international-open-ibjjf-jiu-jitsu-no-gi-championship-2026",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-06",
-      "city": "Waco",
-      "country": "North America",
-      "venue": "Extraco Event Center - Hall B & C",
-      "address": "4601 Bosque Blvd, Waco, TX 76710",
-      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3270/PublicRegistrations?lang=en-US",
-      "priceTiers": [
-        {
-          "name": "Standard",
-          "price": 138.0,
-          "deadline": "2026-11-06"
-        },
-        {
-          "name": "Standard",
-          "price": 167.0,
-          "deadline": "2026-11-27"
-        },
-        {
-          "name": "Waco International Open IBJJF 2026 - Combo",
-          "price": 236.0,
-          "deadline": "2026-11-06"
-        },
-        {
-          "name": "Waco International Open IBJJF 2026 - Combo",
-          "price": 284.0,
-          "deadline": "2026-11-27"
-        }
-      ],
-      "divisions": [],
-      "lat": 35.36172,
-      "lon": -81.428486
-    },
-    {
       "id": 3335,
       "name": "Dublin Fall International Open IBJJF Jiu-Jitsu Championship 2026",
       "slug": "dublin-fall-international-open-ibjjf-jiu-jitsu-championship-2026",
@@ -607,7 +370,7 @@
       "city": "Dublin",
       "country": "Europe",
       "venue": "Sport Ireland National Indoor Arena",
-      "address": "Snugborough Rd, Blanchardstown, Dublin 15, Dublin,  D15 EPN4",
+      "address": "Snugborough Rd, Blanchardstown, Dublin 15, Dublin, D15 EPN4",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3335/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -654,7 +417,7 @@
       "city": "Dublin",
       "country": "Europe",
       "venue": "Sport Ireland National Indoor Arena",
-      "address": "Snugborough Rd, Blanchardstown, Dublin 15, Dublin,  D15 EPN4",
+      "address": "Snugborough Rd, Blanchardstown, Dublin 15, Dublin, D15 EPN4",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3336/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -725,6 +488,43 @@
       "lon": 104.0189468
     },
     {
+      "id": 3270,
+      "name": "Waco International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
+      "slug": "waco-international-open-ibjjf-jiu-jitsu-no-gi-championship-2026",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "city": "Waco",
+      "country": "North America",
+      "venue": "Extraco Event Center - Hall B & C",
+      "address": "4601 Bosque Blvd, Waco, TX 76710",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3270/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 138.0,
+          "deadline": "2026-11-06"
+        },
+        {
+          "name": "Standard",
+          "price": 167.0,
+          "deadline": "2026-11-27"
+        },
+        {
+          "name": "Waco International Open IBJJF 2026 - Combo",
+          "price": 236.0,
+          "deadline": "2026-11-06"
+        },
+        {
+          "name": "Waco International Open IBJJF 2026 - Combo",
+          "price": 284.0,
+          "deadline": "2026-11-27"
+        }
+      ],
+      "divisions": [],
+      "lat": 35.36172,
+      "lon": -81.428486
+    },
+    {
       "id": 3271,
       "name": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
       "slug": "waco-kids-international-open-ibjjf-jiu-jitsu-championship-2026",
@@ -760,7 +560,7 @@
       "city": "Dublin",
       "country": "Europe",
       "venue": "Sport Ireland National Indoor Arena",
-      "address": "Snugborough Rd, Blanchardstown, Dublin 15, Dublin,  D15 EPN4",
+      "address": "Snugborough Rd, Blanchardstown, Dublin 15, Dublin, D15 EPN4",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3337/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -1447,7 +1247,7 @@
       "endDate": "2027-01-31",
       "city": "Los Angeles",
       "country": "North America",
-      "venue": "Los Angeles Convention Center - Hall H",
+      "venue": "Los Angeles Convention Center - South Hall H",
       "address": "1201 S Figueroa St, Los Angeles, CA 90015",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3435/PublicRegistrations?lang=en-US",
       "priceTiers": [
@@ -1484,7 +1284,7 @@
       "endDate": "2027-01-31",
       "city": "Los Angeles",
       "country": "North America",
-      "venue": "Los Angeles Convention Center - Hall H",
+      "venue": "Los Angeles Convention Center - South Hall H",
       "address": "1201 S Figueroa St, Los Angeles, CA 90015",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3436/PublicRegistrations?lang=en-US",
       "priceTiers": [
@@ -1548,7 +1348,7 @@
       "endDate": "2027-01-31",
       "city": "Los Angeles",
       "country": "North America",
-      "venue": "Los Angeles Convention Center - Hall H",
+      "venue": "Los Angeles Convention Center - South Hall H",
       "address": "1201 S Figueroa St, Los Angeles, CA 90015",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3437/PublicRegistrations?lang=en-US",
       "priceTiers": [
@@ -1585,7 +1385,7 @@
       "endDate": "2027-01-31",
       "city": "Los Angeles",
       "country": "North America",
-      "venue": "Los Angeles Convention Center - Hall H",
+      "venue": "Los Angeles Convention Center - South Hall H",
       "address": "1201 S Figueroa St, Los Angeles, CA 90015",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3438/PublicRegistrations?lang=en-US",
       "priceTiers": [
@@ -1803,7 +1603,7 @@
       "city": "London",
       "country": "Europe",
       "venue": "SportsDock - University of East London",
-      "address": "4-6 University Way, London,  E16 2RB",
+      "address": "4-6 University Way, London, E16 2RB",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3486/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -1850,7 +1650,7 @@
       "city": "London",
       "country": "Europe",
       "venue": "SportsDock - University of East London",
-      "address": "4-6 University Way, London,  E16 2RB",
+      "address": "4-6 University Way, London, E16 2RB",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3487/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -1924,7 +1724,7 @@
       "city": "Teres\u00f3polis",
       "country": "South America",
       "venue": "Gin\u00e1sio Poliesportivo Pedro Jahara (Pedr\u00e3o)",
-      "address": "R. Ten. Luiz Meirelles, 211 - V\u00e1rzea, Teres\u00f3polis - RJ, 25955-001, Brazil, Teres\u00f3polis, Rio de Janeiro ",
+      "address": "R. Ten. Luiz Meirelles, 211, V\u00e1rzea, Teres\u00f3polis, RJ 25955 001",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3493/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -1958,10 +1758,10 @@
       "slug": "austin-winter-international-open-ibjjf-jiu-jitsu-championship-2027",
       "startDate": "2027-02-20",
       "endDate": "2027-02-21",
-      "city": "Round Rock,",
+      "city": "Round Rock",
       "country": "North America",
       "venue": "Round Rock Sports Center",
-      "address": "2400 Chisholm Trail Rd, Round Rock,, TX 78681",
+      "address": "2400 Chisholm Trail Rd, Round Rock, TX 78681",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3442/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -1986,7 +1786,7 @@
         }
       ],
       "divisions": [],
-      "lat": 30.5048698,
+      "lat": 30.5048697,
       "lon": -97.6823422
     },
     {
@@ -1995,10 +1795,10 @@
       "slug": "austin-winter-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
       "startDate": "2027-02-20",
       "endDate": "2027-02-21",
-      "city": "Round Rock,",
+      "city": "Round Rock",
       "country": "North America",
       "venue": "Round Rock Sports Center",
-      "address": "2400 Chisholm Trail Rd, Round Rock,, TX 78681",
+      "address": "2400 Chisholm Trail Rd, Round Rock, TX 78681",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3443/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -2023,7 +1823,7 @@
         }
       ],
       "divisions": [],
-      "lat": 30.5048698,
+      "lat": 30.5048697,
       "lon": -97.6823422
     },
     {
@@ -2035,7 +1835,7 @@
       "city": "Teres\u00f3polis",
       "country": "South America",
       "venue": "Gin\u00e1sio Poliesportivo Pedro Jahara (Pedr\u00e3o)",
-      "address": "R. Ten. Luiz Meirelles, 211 - V\u00e1rzea, Teres\u00f3polis - RJ, 25955-001, Brazil, Teres\u00f3polis, Rio de Janeiro ",
+      "address": "R. Ten. Luiz Meirelles, 211, V\u00e1rzea, Teres\u00f3polis, RJ 25955 001",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3494/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -2146,7 +1946,7 @@
       "city": "Teres\u00f3polis",
       "country": "South America",
       "venue": "Gin\u00e1sio Poliesportivo Pedro Jahara (Pedr\u00e3o)",
-      "address": "R. Ten. Luiz Meirelles, 211 - V\u00e1rzea, Teres\u00f3polis - RJ, 25955-001, Brazil, Teres\u00f3polis, Rio de Janeiro ",
+      "address": "R. Ten. Luiz Meirelles, 211, V\u00e1rzea, Teres\u00f3polis, RJ 25955 001",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3495/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -2193,7 +1993,7 @@
       "city": "Teres\u00f3polis",
       "country": "South America",
       "venue": "Gin\u00e1sio Poliesportivo Pedro Jahara (Pedr\u00e3o)",
-      "address": "R. Ten. Luiz Meirelles, 211 - V\u00e1rzea, Teres\u00f3polis - RJ, 25955-001, Brazil, Teres\u00f3polis, Rio de Janeiro ",
+      "address": "R. Ten. Luiz Meirelles, 211, V\u00e1rzea, Teres\u00f3polis, RJ 25955 001",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3496/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -2240,7 +2040,7 @@
       "city": "Barueri",
       "country": "South America",
       "venue": "Gin\u00e1sio Poliesportivo Jos\u00e9 Correa",
-      "address": "Av. Guilherme Perereca Guglielmo, 1000 - Centro, Barueri - SP, 06401-145, Brazil, Barueri, SP 06401 145",
+      "address": "Av. Guilherme Perereca Guglielmo, 1000, Centro, Barueri, SP 06401 145",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3497/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -2272,7 +2072,7 @@
       "city": "Costa Mesa",
       "country": "North America",
       "venue": "OC Fair & Event Center - The Hangar",
-      "address": "88 Fair Dr, Costa Mesa, California 92626",
+      "address": "88 Fair Dr, Costa Mesa, CA 92626",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3488/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -2299,7 +2099,7 @@
       "city": "Costa Mesa",
       "country": "North America",
       "venue": "OC Fair & Event Center - The Hangar",
-      "address": "88 Fair Dr, Costa Mesa, California 92626",
+      "address": "88 Fair Dr, Costa Mesa, CA 92626",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3489/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -2417,10 +2217,10 @@
       "slug": "geneva-international-open-ibjjf-jiu-jitsu-championship-2027",
       "startDate": "2027-03-13",
       "endDate": "2027-03-14",
-      "city": "Gen\u00e8ve",
+      "city": "Geneva",
       "country": "Europe",
       "venue": "Salle Omnisports du Petit-Lancy",
-      "address": "Av. Louis-Bertrand 7, Petit-lancy, Gen\u00e8ve,  1213",
+      "address": "Av. Louis-Bertrand 5/7, Petit-Lancy, Geneva, Geneva 1213",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3477/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -2455,8 +2255,8 @@
         }
       ],
       "divisions": [],
-      "lat": 48.5171427,
-      "lon": -2.7414372
+      "lat": 46.2087129,
+      "lon": 6.1212996
     },
     {
       "id": 3478,
@@ -2464,10 +2264,10 @@
       "slug": "geneva-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
       "startDate": "2027-03-13",
       "endDate": "2027-03-14",
-      "city": "Gen\u00e8ve",
+      "city": "Geneva",
       "country": "Europe",
       "venue": "Salle Omnisports du Petit-Lancy",
-      "address": "Av. Louis-Bertrand 7, Petit-lancy, Gen\u00e8ve,  1213",
+      "address": "Av. Louis-Bertrand 5/7, Petit-Lancy, Geneva, Geneva 1213",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3478/PublicRegistrations?lang=en-US",
       "priceTiers": [
         {
@@ -2502,8 +2302,8 @@
         }
       ],
       "divisions": [],
-      "lat": 48.5171427,
-      "lon": -2.7414372
+      "lat": 46.2087129,
+      "lon": 6.1212996
     },
     {
       "id": 3452,
@@ -2513,7 +2313,7 @@
       "endDate": "2027-03-21",
       "city": "Kissimmee",
       "country": "North America",
-      "venue": "Silver Spurs Arena - Osceola Heritage Park",
+      "venue": "Silver Spurs Arena (Osceola Heritage Park)",
       "address": "1875 Silver Spur Ln, Kissimmee, FL 34744",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3452/PublicRegistrations?lang=en-US",
       "priceTiers": [
@@ -2536,6 +2336,38 @@
       "divisions": [],
       "lat": 35.8905528,
       "lon": -78.5508505
+    },
+    {
+      "id": 3498,
+      "name": "Master International IBJJF Jiu-Jitsu Championship - Europe 2027",
+      "slug": "master-international-ibjjf-jiu-jitsu-championship-europe-2027",
+      "startDate": "2027-04-22",
+      "endDate": "2027-04-25",
+      "city": "Barcelona",
+      "country": "Europe",
+      "venue": "Centre Esportiu Municipal Olimpics Vall d'Hebron",
+      "address": "Pg. de la Vall d'Hebron, 166, Horta-Guinard\u00f3, Barcelona, Catalonia 08035",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3498/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 99.0,
+          "deadline": "2026-12-16"
+        },
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-03-24"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-04-14"
+        }
+      ],
+      "divisions": [],
+      "lat": 41.3118577,
+      "lon": 2.146859
     }
   ]
 }
