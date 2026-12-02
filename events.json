@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:58:26.052335+00:00",
+  "generatedAt": "2026-12-02T08:31:12.301812+00:00",
   "events": [
     {
       "id": 2482,
@@ -1864,6 +1864,80 @@
       "lon": null
     },
     {
+      "id": 3499,
+      "name": "Boise International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "boise-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-21",
+      "city": "Caldwell",
+      "country": "North America",
+      "venue": "The Center at the Canyon County Fair",
+      "address": "110 County Fair Ave, Caldwell, ID 83605",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3499/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-01-22"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-02-12"
+        },
+        {
+          "name": "Boise International Open IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-01-22"
+        },
+        {
+          "name": "Boise International Open IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-02-12"
+        }
+      ],
+      "divisions": [],
+      "lat": 35.9417876,
+      "lon": -81.5262567
+    },
+    {
+      "id": 3500,
+      "name": "Boise International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "slug": "boise-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-21",
+      "city": "Caldwell",
+      "country": "North America",
+      "venue": "The Center at the Canyon County Fair",
+      "address": "110 County Fair Ave, Caldwell, ID 83605",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3500/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-01-22"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-02-12"
+        },
+        {
+          "name": "Boise International Open IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-01-22"
+        },
+        {
+          "name": "Boise International Open IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-02-12"
+        }
+      ],
+      "divisions": [],
+      "lat": 35.9417876,
+      "lon": -81.5262567
+    },
+    {
       "id": 3444,
       "name": "Austin Winter Kids International Open IBJJF Jiu-Jitsu Championship 2027",
       "slug": "austin-winter-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
@@ -2030,6 +2104,33 @@
       "divisions": [],
       "lat": null,
       "lon": null
+    },
+    {
+      "id": 3501,
+      "name": "Boise Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "boise-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "city": "Caldwell",
+      "country": "North America",
+      "venue": "The Center at the Canyon County Fair",
+      "address": "110 County Fair Ave, Caldwell, ID 83605",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3501/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 124.0,
+          "deadline": "2027-01-22"
+        },
+        {
+          "name": "Standard",
+          "price": 138.0,
+          "deadline": "2027-02-12"
+        }
+      ],
+      "divisions": [],
+      "lat": 35.9417876,
+      "lon": -81.5262567
     },
     {
       "id": 3497,
