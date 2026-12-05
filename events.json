@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:38:35.487168+00:00",
+  "generatedAt": "2026-12-05T19:07:55.183286+00:00",
   "events": [
     {
       "id": 2482,
@@ -2320,7 +2320,7 @@
       "endDate": "2027-03-07",
       "city": "Indianapolis",
       "country": "North America",
-      "venue": "Indiana State Fairgrounds & Event Center - Harvest Pavilion",
+      "venue": "Indiana State Fairgrounds & Event Center - Agriculture Building",
       "address": "1202 E 38th St, Indianapolis, IN 46205",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3502/PublicRegistrations?lang=en-US",
       "priceTiers": [
@@ -2357,7 +2357,7 @@
       "endDate": "2027-03-07",
       "city": "Indianapolis",
       "country": "North America",
-      "venue": "Indiana State Fairgrounds & Event Center - Harvest Pavilion",
+      "venue": "Indiana State Fairgrounds & Event Center - Agriculture Building",
       "address": "1202 E 38th St, Indianapolis, IN 46205",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3503/PublicRegistrations?lang=en-US",
       "priceTiers": [
@@ -2394,7 +2394,7 @@
       "endDate": "2027-03-07",
       "city": "Indianapolis",
       "country": "North America",
-      "venue": "Indiana State Fairgrounds & Event Center - Harvest Pavilion",
+      "venue": "Indiana State Fairgrounds & Event Center - Agriculture Building",
       "address": "1202 E 38th St, Indianapolis, IN 46205",
       "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3504/PublicRegistrations?lang=en-US",
       "priceTiers": [
@@ -2772,6 +2772,100 @@
       "divisions": [],
       "lat": 41.3118577,
       "lon": 2.146859
+    },
+    {
+      "id": 3523,
+      "name": "Paris Spring International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "paris-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-09",
+      "city": "Paris",
+      "country": "Europe",
+      "venue": "Stade Pierre de Coubertin",
+      "address": "82 Av. Georges Lafont, Paris, \u00cele de France 75016",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3523/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 99.0,
+          "deadline": "2026-12-18"
+        },
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-04-09"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-04-30"
+        },
+        {
+          "name": "Paris Spring International Open IBJJF 2027 - Combo",
+          "price": 168.0,
+          "deadline": "2026-12-18"
+        },
+        {
+          "name": "Paris Spring International Open IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-04-09"
+        },
+        {
+          "name": "Paris Spring International Open IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-04-30"
+        }
+      ],
+      "divisions": [],
+      "lat": 48.8787706,
+      "lon": 2.3222823
+    },
+    {
+      "id": 3524,
+      "name": "Paris Spring International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "slug": "paris-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-09",
+      "city": "Paris",
+      "country": "Europe",
+      "venue": "Stade Pierre de Coubertin",
+      "address": "82 Av. Georges Lafont, Paris, \u00cele de France 75016",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3524/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 99.0,
+          "deadline": "2026-12-18"
+        },
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-04-09"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-04-30"
+        },
+        {
+          "name": "Paris Spring International Open IBJJF 2027 - Combo",
+          "price": 168.0,
+          "deadline": "2026-12-18"
+        },
+        {
+          "name": "Paris Spring International Open IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-04-09"
+        },
+        {
+          "name": "Paris Spring International Open IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-04-30"
+        }
+      ],
+      "divisions": [],
+      "lat": 48.8787706,
+      "lon": 2.3222823
     }
   ]
 }
