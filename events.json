@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T01:19:12.274774+00:00",
+  "generatedAt": "2026-12-11T04:10:43.349307+00:00",
   "events": [
     {
       "id": 2482,
@@ -2481,6 +2481,107 @@
       "divisions": [],
       "lat": 48.8787706,
       "lon": 2.3222823
+    },
+    {
+      "id": 3527,
+      "name": "Montreal International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "montreal-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-16",
+      "city": "Montreal",
+      "country": "North America",
+      "venue": "Centre Pierre-Charbonneau",
+      "address": "3000 Rue Viau, Montreal, QC H1V 3J3",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3527/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-04-16"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-05-07"
+        },
+        {
+          "name": "Montreal International Open IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-04-16"
+        },
+        {
+          "name": "Montreal International Open IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-05-07"
+        }
+      ],
+      "divisions": [],
+      "lat": 45.5977445,
+      "lon": -73.5842072
+    },
+    {
+      "id": 3528,
+      "name": "Montreal International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "slug": "montreal-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-16",
+      "city": "Montreal",
+      "country": "North America",
+      "venue": "Centre Pierre-Charbonneau",
+      "address": "3000 Rue Viau, Montreal, QC H1V 3J3",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3528/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-04-16"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-05-07"
+        },
+        {
+          "name": "Montreal International Open IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-04-16"
+        },
+        {
+          "name": "Montreal International Open IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-05-07"
+        }
+      ],
+      "divisions": [],
+      "lat": 45.5977445,
+      "lon": -73.5842072
+    },
+    {
+      "id": 3529,
+      "name": "Montreal Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "montreal-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "city": "Montreal",
+      "country": "North America",
+      "venue": "Centre Pierre-Charbonneau",
+      "address": "3000 Rue Viau, Montreal, QC H1V 3J3",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3529/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 124.0,
+          "deadline": "2027-04-16"
+        },
+        {
+          "name": "Standard",
+          "price": 138.0,
+          "deadline": "2027-05-07"
+        }
+      ],
+      "divisions": [],
+      "lat": 45.5977445,
+      "lon": -73.5842072
     }
   ]
 }
