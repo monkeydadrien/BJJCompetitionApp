@@ -51,6 +51,10 @@
     "lat": 35.8238622,
     "lon": 139.9196738
   },
+  "chicago, north america": {
+    "lat": 41.8958413,
+    "lon": -87.6356943
+  },
   "chicago, us": {
     "lat": 41.8755616,
     "lon": -87.6244212
@@ -239,6 +243,10 @@
     "lat": -23.4685063,
     "lon": -52.0463914
   },
+  "markham, north america": {
+    "lat": 43.8546439,
+    "lon": -79.3623146
+  },
   "melbourne, oceania": {
     "lat": -37.8505195,
     "lon": 144.832683
@@ -246,6 +254,10 @@
   "memphis, north america": {
     "lat": 34.9964116,
     "lon": -89.9399399
+  },
+  "milan, europe": {
+    "lat": 45.4802367,
+    "lon": 8.9074068
   },
   "montreal, north america": {
     "lat": 45.5977445,

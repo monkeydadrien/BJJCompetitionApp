@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:11:45.612559+00:00",
+  "generatedAt": "2026-12-17T17:07:29.768175+00:00",
   "events": [
     {
       "id": 2482,
@@ -2251,6 +2251,297 @@
       "lon": -158.0257631
     },
     {
+      "id": 3533,
+      "name": "Milan International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "slug": "milan-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-11",
+      "city": "Milan",
+      "country": "Europe",
+      "venue": "Allianz Cloud",
+      "address": "Piazza Carlo Stuparich, 1, Milan, MI 20148",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3533/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 99.0,
+          "deadline": "2027-01-01"
+        },
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-03-12"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-04-02"
+        },
+        {
+          "name": "Milan International Open IBJJF 2027 - Combo",
+          "price": 168.0,
+          "deadline": "2027-01-01"
+        },
+        {
+          "name": "Milan International Open IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-03-12"
+        },
+        {
+          "name": "Milan International Open IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-04-02"
+        }
+      ],
+      "divisions": [],
+      "lat": 45.4802367,
+      "lon": 8.9074068
+    },
+    {
+      "id": 3534,
+      "name": "Milan International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "milan-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-11",
+      "city": "Milan",
+      "country": "Europe",
+      "venue": "Allianz Cloud",
+      "address": "Piazza Carlo Stuparich, 1, Milan, MI 20148",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3534/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 99.0,
+          "deadline": "2027-01-01"
+        },
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-03-12"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-04-02"
+        },
+        {
+          "name": "Milan International Open IBJJF 2027 - Combo",
+          "price": 168.0,
+          "deadline": "2027-01-01"
+        },
+        {
+          "name": "Milan International Open IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-03-12"
+        },
+        {
+          "name": "Milan International Open IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-04-02"
+        }
+      ],
+      "divisions": [],
+      "lat": 45.4802367,
+      "lon": 8.9074068
+    },
+    {
+      "id": 3535,
+      "name": "Milan Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "milan-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-11",
+      "city": "Milan",
+      "country": "Europe",
+      "venue": "Allianz Cloud",
+      "address": "Piazza Carlo Stuparich, 1, Milan, MI 20148",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3535/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 95.0,
+          "deadline": "2027-01-01"
+        },
+        {
+          "name": "Standard",
+          "price": 124.0,
+          "deadline": "2027-03-12"
+        },
+        {
+          "name": "Standard",
+          "price": 138.0,
+          "deadline": "2027-04-02"
+        }
+      ],
+      "divisions": [],
+      "lat": 45.4802367,
+      "lon": 8.9074068
+    },
+    {
+      "id": 3530,
+      "name": "Toronto Spring International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "slug": "oronto-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-18",
+      "city": "Markham",
+      "country": "North America",
+      "venue": "Markham Pan Am Centre",
+      "address": "16 Main St Unionville, Markham, ON L3R 0W7",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3530/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-03-19"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-04-09"
+        },
+        {
+          "name": "Toronto Spring International Open IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-03-19"
+        },
+        {
+          "name": "Toronto Spring International Open IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-04-09"
+        }
+      ],
+      "divisions": [],
+      "lat": 43.8546439,
+      "lon": -79.3623146
+    },
+    {
+      "id": 3531,
+      "name": "Toronto Spring Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "oronto-spring-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-18",
+      "city": "Markham",
+      "country": "North America",
+      "venue": "Markham Pan Am Centre",
+      "address": "16 Main St Unionville, Markham, ON L3R 0W7",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3531/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 124.0,
+          "deadline": "2027-03-19"
+        },
+        {
+          "name": "Standard",
+          "price": 138.0,
+          "deadline": "2027-04-09"
+        }
+      ],
+      "divisions": [],
+      "lat": 43.8546439,
+      "lon": -79.3623146
+    },
+    {
+      "id": 3532,
+      "name": "Toronto Spring International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "oronto-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-18",
+      "city": "Markham",
+      "country": "North America",
+      "venue": "Markham Pan Am Centre",
+      "address": "16 Main St Unionville, Markham, ON L3R 0W7",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3532/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-03-19"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-04-09"
+        },
+        {
+          "name": "Toronto Spring International Open IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-03-19"
+        },
+        {
+          "name": "Toronto Spring International Open IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-04-09"
+        }
+      ],
+      "divisions": [],
+      "lat": 43.8546439,
+      "lon": -79.3623146
+    },
+    {
+      "id": 3536,
+      "name": "Dublin Spring International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "dublin-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-17",
+      "city": "Dublin",
+      "country": "Europe",
+      "venue": "Sport Ireland National Indoor Arena",
+      "address": "Snugborough Rd, Blanchardstown, Dublin, D15 EPN4",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3536/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 99.0,
+          "deadline": "2027-01-01"
+        },
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-03-19"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-04-09"
+        }
+      ],
+      "divisions": [],
+      "lat": 48.8807069,
+      "lon": 2.3247427
+    },
+    {
+      "id": 3537,
+      "name": "European Kids IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "uropean-kids-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-18",
+      "city": "Dublin",
+      "country": "Europe",
+      "venue": "Sport Ireland National Indoor Arena",
+      "address": "Snugborough Rd, Blanchardstown, Dublin, D15 EPN4",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3537/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 95.0,
+          "deadline": "2027-01-01"
+        },
+        {
+          "name": "Standard",
+          "price": 124.0,
+          "deadline": "2027-03-19"
+        },
+        {
+          "name": "Standard",
+          "price": 138.0,
+          "deadline": "2027-04-09"
+        }
+      ],
+      "divisions": [],
+      "lat": 48.8807069,
+      "lon": 2.3247427
+    },
+    {
       "id": 3498,
       "name": "Master International IBJJF Jiu-Jitsu Championship - Europe 2027",
       "slug": "master-international-ibjjf-jiu-jitsu-championship-europe-2027",
@@ -2281,6 +2572,181 @@
       "divisions": [],
       "lat": 41.3118577,
       "lon": 2.146859
+    },
+    {
+      "id": 3538,
+      "name": "Denver International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "denver-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-25",
+      "city": "Denver",
+      "country": "North America",
+      "venue": "Regis University - Regis Field House",
+      "address": "3333 Regis Blvd, Denver, CO 80221",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3538/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-03-26"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-04-16"
+        },
+        {
+          "name": "Denver International Open IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-03-26"
+        },
+        {
+          "name": "Denver International Open IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-04-16"
+        }
+      ],
+      "divisions": [],
+      "lat": 35.5312452,
+      "lon": -81.0297994
+    },
+    {
+      "id": 3539,
+      "name": "Denver International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "slug": "denver-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-25",
+      "city": "Denver",
+      "country": "North America",
+      "venue": "Regis University - Regis Field House",
+      "address": "3333 Regis Blvd, Denver, CO 80221",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3539/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-03-26"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-04-16"
+        },
+        {
+          "name": "Denver International Open IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-03-26"
+        },
+        {
+          "name": "Denver International Open IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-04-16"
+        }
+      ],
+      "divisions": [],
+      "lat": 35.5312452,
+      "lon": -81.0297994
+    },
+    {
+      "id": 3540,
+      "name": "Chicago Spring International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "chicago-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-25",
+      "city": "Chicago",
+      "country": "North America",
+      "venue": "Dr. Conrad Worrill Track & Field Center",
+      "address": "10201 S Cottage Grove Ave, Chicago, IL 60628",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3540/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-03-26"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-04-16"
+        },
+        {
+          "name": "Chicago Spring International IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-03-26"
+        },
+        {
+          "name": "Chicago Spring International IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-04-16"
+        }
+      ],
+      "divisions": [],
+      "lat": 41.8958413,
+      "lon": -87.6356943
+    },
+    {
+      "id": 3541,
+      "name": "Chicago Spring International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "slug": "chicago-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-25",
+      "city": "Chicago",
+      "country": "North America",
+      "venue": "Dr. Conrad Worrill Track & Field Center",
+      "address": "10201 S Cottage Grove Ave, Chicago, IL 60628",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3541/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 143.0,
+          "deadline": "2027-03-26"
+        },
+        {
+          "name": "Standard",
+          "price": 174.0,
+          "deadline": "2027-04-16"
+        },
+        {
+          "name": "Chicago Spring International IBJJF 2027 - Combo",
+          "price": 245.0,
+          "deadline": "2027-03-26"
+        },
+        {
+          "name": "Chicago Spring International IBJJF 2027 - Combo",
+          "price": 295.0,
+          "deadline": "2027-04-16"
+        }
+      ],
+      "divisions": [],
+      "lat": 41.8958413,
+      "lon": -87.6356943
+    },
+    {
+      "id": 3542,
+      "name": "Chicago Spring Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "chicago-spring-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "city": "Chicago",
+      "country": "North America",
+      "venue": "Dr. Conrad Worrill Track & Field Center",
+      "address": "10201 S Cottage Grove Ave, Chicago, IL 60628",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3542/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 124.0,
+          "deadline": "2027-03-26"
+        },
+        {
+          "name": "Standard",
+          "price": 138.0,
+          "deadline": "2027-04-16"
+        }
+      ],
+      "divisions": [],
+      "lat": 41.8958413,
+      "lon": -87.6356943
     },
     {
       "id": 3523,
