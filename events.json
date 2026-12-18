@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:07:29.768175+00:00",
+  "generatedAt": "2026-12-18T16:42:26.308326+00:00",
   "events": [
     {
       "id": 2482,
@@ -2047,6 +2047,100 @@
       "divisions": [],
       "lat": 35.8905528,
       "lon": -78.5508505
+    },
+    {
+      "id": 3544,
+      "name": "Seoul International Open IBJJF Jiu-Jitsu Championship 2027",
+      "slug": "oul-international-open-ibjjf-jiu-jitsu-championship-2027",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-28",
+      "city": "Suwon-si",
+      "country": "Asia",
+      "venue": "Ajou University Gymnasium",
+      "address": "Yeongtong-gu, Suwon-si, Gyeonggi-do, South Korea, Suwon-si, Gyeonggi do",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3544/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 114.0,
+          "deadline": "2027-01-01"
+        },
+        {
+          "name": "Standard",
+          "price": 121.0,
+          "deadline": "2027-02-26"
+        },
+        {
+          "name": "Standard",
+          "price": 127.0,
+          "deadline": "2027-03-19"
+        },
+        {
+          "name": "Seoul International IBJJF 2027 - Combo",
+          "price": 194.0,
+          "deadline": "2027-01-01"
+        },
+        {
+          "name": "Seoul International IBJJF 2027 - Combo",
+          "price": 206.0,
+          "deadline": "2027-02-26"
+        },
+        {
+          "name": "Seoul International IBJJF 2027 - Combo",
+          "price": 216.0,
+          "deadline": "2027-03-19"
+        }
+      ],
+      "divisions": [],
+      "lat": 37.2589781,
+      "lon": 127.0045787
+    },
+    {
+      "id": 3545,
+      "name": "Seoul International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+      "slug": "oul-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-28",
+      "city": "Suwon-si",
+      "country": "Asia",
+      "venue": "Ajou University Gymnasium",
+      "address": "Yeongtong-gu, Suwon-si, Gyeonggi-do, South Korea, Suwon-si, Gyeonggi do",
+      "registrationUrl": "https://www.ibjjfdb.com/ChampionshipResults/3545/PublicRegistrations?lang=en-US",
+      "priceTiers": [
+        {
+          "name": "Standard",
+          "price": 114.0,
+          "deadline": "2027-01-01"
+        },
+        {
+          "name": "Standard",
+          "price": 121.0,
+          "deadline": "2027-02-26"
+        },
+        {
+          "name": "Standard",
+          "price": 127.0,
+          "deadline": "2027-03-19"
+        },
+        {
+          "name": "Seoul International IBJJF 2027 - Combo",
+          "price": 194.0,
+          "deadline": "2027-01-01"
+        },
+        {
+          "name": "Seoul International IBJJF 2027 - Combo",
+          "price": 206.0,
+          "deadline": "2027-02-26"
+        },
+        {
+          "name": "Seoul International IBJJF 2027 - Combo",
+          "price": 216.0,
+          "deadline": "2027-03-19"
+        }
+      ],
+      "divisions": [],
+      "lat": 37.2589781,
+      "lon": 127.0045787
     },
     {
       "id": 3505,
